@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Zain — Get in touch to discuss web development, collaborations, or the ICE 1411 Web Technologies module at Bangor University." />
+  <meta name="keywords" content="contact, Zain, portfolio, web development, Bangor University" />
+  <meta name="author" content="Zain" />
+  <title>Zain | Portfolio — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── Header / Navigation ── -->
+<header>
+  <nav>
+    <a href="index.html" class="logo">Zain.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">🌙</button>
+    <div class="menu-toggle" role="button" aria-label="Toggle menu" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ── Page Header ── -->
+  <section class="page-header">
+    <span class="section-label">Let's connect</span>
+    <h1>Get in Touch</h1>
+    <p>
+      Whether you have a question about my work, want to discuss a project,
+      or just say hello — my inbox is always open.
+    </p>
+  </section>
+
+  <!-- ── Contact Content ── -->
+  <section>
+    <div class="container">
+      <div class="contact-grid fade-up">
+
+        <!-- Contact Form -->
+        <div>
+          <span class="section-label">Send a message</span>
+          <h2 style="margin-bottom:24px;">Drop me a Line</h2>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message &#10142;</button>
+          </form>
+
+          <div id="formSuccess" class="form-success" role="alert">
+            ✓ &nbsp;Thank you! Your message has been sent successfully. I'll get back to you soon.
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div>
+            <span class="section-label">Find me at</span>
+            <h2 style="margin-bottom:24px;">Contact Details</h2>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon" aria-hidden="true">🏫</div>
+            <div>
+              <h4>University</h4>
+              <p>Bangor University<br>School of Computer Science &amp; Electronic Engineering</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon" aria-hidden="true">📧</div>
+            <div>
+              <h4>Module Enquiries</h4>
+              <p>
+                For ICE 1411 / 4111 module queries:<br>
+                <a href="mailto:p.butcher@bangor.ac.uk" style="color:var(--accent);">p.butcher@bangor.ac.uk</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Bangor, Gwynedd<br>North Wales, UK</p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:8px;">
+            <h3 style="margin-bottom:12px;">📚 Useful Resources</h3>
+            <p style="margin-bottom:12px;font-size:.9rem;">Resources that helped throughout this module:</p>
+            <ul style="display:flex;flex-direction:column;gap:8px;font-size:.9rem;">
+              <li>
+                <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">
+                  🌐 W3C — Web Standards Body
+                </a>
+              </li>
+              <li>
+                <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">
+                  📖 MDN Web Docs
+                </a>
+              </li>
+              <li>
+                <a href="https://fonts.google.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">
+                  🔤 Google Fonts
+                </a>
+              </li>
+              <li>
+                <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">
+                  ✅ W3C HTML Validator
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Extra info strip ── -->
+  <section style="background:var(--surface);padding:48px 0;">
+    <div class="container fade-up" style="text-align:center;">
+      <h2 style="margin-bottom:12px;">Ready to explore the site?</h2>
+      <p style="max-width:440px;margin:0 auto 24px;">
+        Head over to the Gallery page to see the dynamic JSON gallery and
+        interactive carousel in action.
+      </p>
+      <a href="gallery.html" class="btn btn-primary">View Gallery</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <p>Designed &amp; built by <strong style="color:#fff;">Zain</strong> &mdash; Bangor University, ICE 1411</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p style="font-size:.8rem;">&copy; 2026 Zain. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

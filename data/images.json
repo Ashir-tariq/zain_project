@@ -1,0 +1,86 @@
+{
+  "images": [
+   {
+
+  "id": 1,
+  "emoji": "🎨",
+  "url": "images/img1.jpeg",
+  "thumb": "images/img1.jpeg",
+  "title": "My Travel Journey",
+  "caption": "A beautiful memory captured during my travel adventure.",
+  "bg": "#DBEAFE"
+},
+    {
+      "id": 2,
+      "emoji": "🎨",
+      "url": "images/img2.jpeg",
+      "thumb": "images/img2.jpeg",
+      "title": "Best Friends Vibes 😎",
+      "caption": "Good moments, real friendship, and memories captured in one frame. ✨",
+      "bg": "#FCE7F3"
+    },
+    {
+      "id": 3,
+      "emoji": "📊",
+      "url": "images/img3.jpeg",
+      "thumb": "images/img3.jpeg",
+      "title": "City Lights & Sunset Skies 🌆",
+      "caption": "Standing still while the city moves, enjoying the beauty of the sunset and peaceful moments in the heart of the city. ✨",
+      "bg": "#D1FAE5"
+    },
+    {
+      "id": 4,
+      "emoji": "📱",
+      "url": "images/img4.jpeg",
+      "thumb": "images/img4.jpeg",
+      "title": "Harbor Side Memories ⚓",
+      "caption": "Chasing calm moments by the water, where every journey feels like a new adventure. 🌊✨.",
+      "bg": "#FEF3C7"
+    },
+    {
+      "id": 5,
+      "emoji": "🔐",
+      "url": "images/img5.jpeg",
+      "thumb": "images/img5.jpeg",
+      "title": "Sunset in the City 🌆",
+      "caption": "Lost in the beauty of golden skies and timeless city views. ✨",
+      "bg": "#EDE9FE"
+    },
+    {
+      "id": 6,
+      "emoji": "🌐",
+      "url": "images/img6.jpeg",
+      "thumb": "images/img6.jpeg",
+      "title": "Checkmate Nights ♟️",
+      "caption": "A game of strategy, patience, and sharp minds under the city lights. Every move brings a new challenge and a memorable moment. ✨",
+      "bg": "#CFFAFE"
+    },
+    {
+      "id": 7,
+      "emoji": "🗂️",
+      "url": "images/img7.jpeg",
+      "thumb": "images/img7.jpeg",
+      "title": "Road Trip Memories 🚗",
+      "caption": "Good friends, endless laughs, and unforgettable journeys together.Some of the best memories are made on the road. ✨",
+      "bg": "#FEE2E2"
+    },
+    {
+      "id": 8,
+      "emoji": "⚡",
+      "url": "images/img8.png",
+      "thumb": "images/img8.png",
+      "title": "Into the Wild 🌿",
+      "caption": "Surrounded by nature, mountains, and peaceful waters.A perfect moment to pause, breathe, and enjoy the beauty around. ✨",
+      "bg": "#FEF9C3"
+    },
+    {
+      "id": 9,
+      "emoji": "♿",
+      "url": "images/img9.jpeg",
+      "thumb": "images/img9.jpeg",
+      "title": "The Game of Strategy ♟️",
+      "caption": "Every chess move is a battle between patience and intelligence.A timeless game where focus and strategy lead the way. ✨",
+      "bg": "#DCFCE7"
+    }
+  ]
+}
